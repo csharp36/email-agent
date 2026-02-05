@@ -11,5 +11,9 @@ build/
 # Database
 *.db
 
+# Google OAuth credentials
+src/main/resources/credentials.json
+tokens/
+
 # OS
 .DS_Store

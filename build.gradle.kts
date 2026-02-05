@@ -22,6 +22,11 @@ dependencies {
     implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.16.1")
     implementation("org.jline:jline:3.25.1")
     implementation("com.github.javafaker:javafaker:1.0.2")
+
+    // Gmail API
+    implementation("com.google.api-client:google-api-client:2.2.0")
+    implementation("com.google.oauth-client:google-oauth-client-jetty:1.34.1")
+    implementation("com.google.apis:google-api-services-gmail:v1-rev20231218-2.0.0")
 }
 
 application {

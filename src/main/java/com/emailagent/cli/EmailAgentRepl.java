@@ -2,6 +2,7 @@ package com.emailagent.cli;
 
 import com.emailagent.agent.AgentOrchestrator;
 import com.emailagent.email.EmailService;
+import com.emailagent.email.GmailEmailService;
 import com.emailagent.email.MockEmailService;
 import org.jline.reader.LineReader;
 import org.jline.reader.LineReaderBuilder;
@@ -14,17 +15,18 @@ import java.io.IOException;
 
 public class EmailAgentRepl {
     private static final String PROMPT = "> ";
-    private static final String WELCOME_MESSAGE = """
+    private static final String WELCOME_MESSAGE_TEMPLATE = """
 
         ╔═══════════════════════════════════════════════════════════╗
         ║              Email Organization Assistant                  ║
+        ║                     [%s MODE]                        ║
         ╠═══════════════════════════════════════════════════════════╣
         ║  I can help you organize and manage your emails.          ║
         ║                                                           ║
         ║  Try asking me to:                                        ║
         ║    - Show unread emails                                   ║
         ║    - Search for emails about "budget"                     ║
-        ║    - Categorize email-003 as NEWSLETTER                   ║
+        ║    - Categorize <email-id> as NEWSLETTER                  ║
         ║    - Give me a digest of my inbox                         ║
         ║                                                           ║
         ║  Commands:                                                ║
@@ -37,10 +39,23 @@ public class EmailAgentRepl {
 
     private final AgentOrchestrator orchestrator;
     private final boolean debugMode;
+    private final String welcomeMessage;
 
-    public EmailAgentRepl(boolean debugMode) {
+    public EmailAgentRepl(boolean debugMode, boolean useGmail) {
         this.debugMode = debugMode;
-        EmailService emailService = new MockEmailService();
+
+        EmailService emailService;
+        String mode;
+
+        if (useGmail) {
+            emailService = new GmailEmailService();
+            mode = " GMAIL ";
+        } else {
+            emailService = new MockEmailService();
+            mode = " MOCK  ";
+        }
+
+        this.welcomeMessage = String.format(WELCOME_MESSAGE_TEMPLATE, mode);
         this.orchestrator = new AgentOrchestrator(emailService, debugMode);
     }
 
@@ -54,7 +69,7 @@ public class EmailAgentRepl {
                     .terminal(terminal)
                     .build();
 
-            System.out.println(WELCOME_MESSAGE);
+            System.out.println(welcomeMessage);
 
             while (true) {
                 String line;
@@ -88,7 +103,7 @@ public class EmailAgentRepl {
                 }
 
                 if (lowerInput.equals("help")) {
-                    System.out.println(WELCOME_MESSAGE);
+                    System.out.println(welcomeMessage);
                     continue;
                 }
 
@@ -114,7 +129,7 @@ public class EmailAgentRepl {
 
     private void runFallback() {
         // Fallback to basic console if JLine fails
-        System.out.println(WELCOME_MESSAGE);
+        System.out.println(welcomeMessage);
 
         java.util.Scanner scanner = new java.util.Scanner(System.in);
 
@@ -144,7 +159,7 @@ public class EmailAgentRepl {
             }
 
             if (lowerInput.equals("help")) {
-                System.out.println(WELCOME_MESSAGE);
+                System.out.println(welcomeMessage);
                 continue;
             }
 
