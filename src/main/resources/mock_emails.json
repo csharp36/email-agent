@@ -1,0 +1,134 @@
+[
+  {
+    "id": "email-001",
+    "subject": "Q1 Budget Review Required",
+    "senderEmail": "sarah.chen@company.com",
+    "senderName": "Sarah Chen",
+    "bodyText": "Hi,\n\nI need you to review the Q1 budget proposal before our meeting with the CFO tomorrow. Please pay special attention to the marketing allocation section as there have been some concerns raised.\n\nThe document is attached. Please send your feedback by EOD.\n\nThanks,\nSarah",
+    "receivedAt": "2024-01-15T09:30:00",
+    "isRead": false,
+    "category": "WORK",
+    "priority": "URGENT"
+  },
+  {
+    "id": "email-002",
+    "subject": "Client Meeting Tomorrow - Prep Needed",
+    "senderEmail": "manager@company.com",
+    "senderName": "John Manager",
+    "bodyText": "Team,\n\nReminder that we have the Acme Corp presentation tomorrow at 2 PM. Please review the deck and come prepared with your sections.\n\nKey points to cover:\n- Q4 results\n- 2024 roadmap\n- Integration timeline\n\nLet me know if you have any questions.\n\nBest,\nJohn",
+    "receivedAt": "2024-01-15T08:15:00",
+    "isRead": false,
+    "category": "WORK",
+    "priority": "URGENT"
+  },
+  {
+    "id": "email-003",
+    "subject": "Your Weekly Medium Digest",
+    "senderEmail": "noreply@medium.com",
+    "senderName": "Medium Daily Digest",
+    "bodyText": "Here are this week's top stories picked for you:\n\n1. The Future of AI in Software Development\n2. 10 Productivity Hacks for Remote Workers\n3. Understanding Microservices Architecture\n4. Why TypeScript is Taking Over\n5. The Art of Code Review\n\nRead more on Medium.",
+    "receivedAt": "2024-01-15T07:00:00",
+    "isRead": false,
+    "category": null,
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-004",
+    "subject": "Substack: New post from Tech Insights",
+    "senderEmail": "newsletter@substack.com",
+    "senderName": "Substack",
+    "bodyText": "Tech Insights just published a new post:\n\n'The Rise of Local-First Software'\n\nAs cloud computing matures, a new paradigm is emerging that puts user data back in their hands...\n\nClick to read the full article.",
+    "receivedAt": "2024-01-14T18:30:00",
+    "isRead": false,
+    "category": null,
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-005",
+    "subject": "TechCrunch Daily: AI Startup Raises $100M",
+    "senderEmail": "daily@techcrunch.com",
+    "senderName": "TechCrunch",
+    "bodyText": "Today's top stories:\n\n- AI Startup Raises $100M Series B\n- Apple Announces New M4 Chip\n- Google Updates Search Algorithm\n- Tesla Delays Cybertruck Again\n\nRead the full newsletter at TechCrunch.com",
+    "receivedAt": "2024-01-14T16:00:00",
+    "isRead": false,
+    "category": null,
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-006",
+    "subject": "Amazon: Your order has shipped!",
+    "senderEmail": "shipping@amazon.com",
+    "senderName": "Amazon",
+    "bodyText": "Great news! Your order #123-4567890 has shipped.\n\nItems:\n- Mechanical Keyboard (1)\n- USB-C Hub (1)\n\nEstimated delivery: January 17-18\n\nTrack your package at amazon.com/orders",
+    "receivedAt": "2024-01-14T14:22:00",
+    "isRead": true,
+    "category": "PROMOTIONAL",
+    "priority": "LOW"
+  },
+  {
+    "id": "email-007",
+    "subject": "Best Buy: Weekend Sale - Up to 50% Off!",
+    "senderEmail": "deals@bestbuy.com",
+    "senderName": "Best Buy",
+    "bodyText": "Don't miss our biggest sale of the year!\n\n- 4K TVs starting at $299\n- Laptops up to 40% off\n- Gaming accessories BOGO\n\nSale ends Sunday. Shop now!",
+    "receivedAt": "2024-01-14T10:00:00",
+    "isRead": false,
+    "category": null,
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-008",
+    "subject": "Lunch this weekend?",
+    "senderEmail": "alex.friend@gmail.com",
+    "senderName": "Alex Thompson",
+    "bodyText": "Hey!\n\nIt's been a while since we caught up. Want to grab lunch this Saturday? I was thinking that new Italian place downtown.\n\nLet me know what works for you!\n\nAlex",
+    "receivedAt": "2024-01-14T09:45:00",
+    "isRead": false,
+    "category": "PERSONAL",
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-009",
+    "subject": "Re: Family dinner plans",
+    "senderEmail": "mom@family.com",
+    "senderName": "Mom",
+    "bodyText": "Hi sweetie,\n\nJust confirming dinner at our place on Sunday at 6 PM. Your sister is bringing dessert, so just bring yourself!\n\nCan't wait to see you.\n\nLove,\nMom",
+    "receivedAt": "2024-01-13T19:30:00",
+    "isRead": false,
+    "category": "PERSONAL",
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-010",
+    "subject": "Project Update: API Integration Complete",
+    "senderEmail": "dev.team@company.com",
+    "senderName": "Dev Team",
+    "bodyText": "Hi all,\n\nWanted to let you know that the API integration with the payment provider is now complete. All tests are passing and it's ready for QA review.\n\nKey changes:\n- New PaymentService class\n- Updated webhook handlers\n- Added retry logic for failed transactions\n\nPR is ready for review: #1234\n\nThanks,\nDev Team",
+    "receivedAt": "2024-01-13T16:00:00",
+    "isRead": true,
+    "category": "WORK",
+    "priority": "NORMAL"
+  },
+  {
+    "id": "email-011",
+    "subject": "Your GitHub notification",
+    "senderEmail": "notifications@github.com",
+    "senderName": "GitHub",
+    "bodyText": "New activity on repositories you're watching:\n\n- user/repo: New release v2.0.0\n- org/project: Issue #42 was closed\n- team/lib: PR #100 was merged\n\nManage your notification settings at github.com/settings/notifications",
+    "receivedAt": "2024-01-13T14:22:00",
+    "isRead": true,
+    "category": "WORK",
+    "priority": "LOW"
+  },
+  {
+    "id": "email-012",
+    "subject": "Urgent: Server Downtime Scheduled",
+    "senderEmail": "ops@company.com",
+    "senderName": "IT Operations",
+    "bodyText": "NOTICE: Planned maintenance window\n\nDate: January 20, 2024\nTime: 2:00 AM - 6:00 AM EST\nAffected systems: Production database cluster\n\nPlease plan accordingly. Contact IT if you have concerns.\n\nIT Operations Team",
+    "receivedAt": "2024-01-13T11:00:00",
+    "isRead": false,
+    "category": "WORK",
+    "priority": "HIGH"
+  }
+]
